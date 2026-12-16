@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6fa;color:#10243e;font:15px/1.45 system-ui,sans-serif}
+.wrap{width:min(1080px,92%);margin:auto}
+.bar,strong,button,.switch,#days{display:flex;align-items:center;gap:10px}
+.bar{justify-content:space-between}
+header{background:white;border-bottom:1px solid #dfe6ef;padding:14px 0}
+strong{font-size:21px;letter-spacing:-.8px}
+button{color:#405470;cursor:pointer;background:transparent;border:none;font:600 14px system-ui;padding:10px 15px;border-radius:9px;justify-content:center}
+button:hover{background:#e5efff;color:#064abc}
+button:disabled{opacity:.6}
+#reload{border:1px solid #dae2ee}
+#reload span{font-size:21px;line-height:18px;color:#0763ed}
+.intro{margin-top:32px;align-items:end;flex-wrap:wrap}
+small{font-size:11px;text-transform:uppercase;letter-spacing:1.55px;color:#1161d5;font-weight:750}
+h1,h2{margin:2px 0 0;letter-spacing:-.045em;line-height:1.15}
+h1{font-size:clamp(26px,4vw,40px)}
+h2{font-size:26px}
+#days{padding:4px;background:#e4eaf3;border-radius:12px;gap:2px}
+#days [aria-pressed=true]{background:#10243e;color:white}
+p,footer,.weather,.height{color:#576c86;font-size:13px}
+p{margin:12px 0 20px}
+section{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+article{background:white;border:1px solid #dee5ee;box-shadow:0 4px 12px #253c6107;border-radius:20px;overflow:hidden}
+.title{padding:16px 21px}
+.height{background:#eff4fa;padding:5px 10px;border-radius:8px;font-weight:650}
+.camera{display:grid;place-items:center;position:relative;background:linear-gradient(145deg,#345678,#132c49);height:clamp(165px,17vw,224px);color:white;overflow:hidden}
+.camera img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform .35s}
+.camera:hover img{transform:scale(1.025)}
+.caption{position:absolute;bottom:12px;left:16px;border-radius:7px;background:#08172ec7;padding:6px 11px;font-size:13px;font-weight:600}
+.switch{border-bottom:1px solid #e6ecf4;padding:9px 16px;gap:4px}
+.switch button{font-size:13px;padding:8px 11px}
+.switch [aria-pressed=true]{background:#e6f0ff;color:#075dcf}
+.weather{display:grid;grid-template-columns:1.2fr 1fr 1fr;text-align:center;padding:18px 4px;min-height:84px}
+.weather:not(:has(div)){display:block}
+.weather div+div{border-left:1px solid #e1e8f1}
+b{display:block;color:#10243e;font-size:clamp(17px,2vw,22px);letter-spacing:-.04em}
+footer{padding:25px 0 40px}
+footer a{color:inherit}
+@media(max-width:760px){
+section{grid-template-columns:1fr}
+.intro{margin-top:22px;gap:18px}
+#days{width:100%}
+#days button{flex:1;padding:11px 4px;font-size:13px}
+.camera{height:clamp(170px,48vw,295px)}
+#reload{padding:9px;font-size:12px}
+strong{font-size:18px;gap:5px}
+.weather{font-size:12px}
+}

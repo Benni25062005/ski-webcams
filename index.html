@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pistenblick · Vorarlberg</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap bar">
+<strong><svg width="37" height="28" viewBox="0 0 37 28" aria-hidden="true"><path fill="#0763ed" d="M0 26 15 1l5 8-10 17zm14 0L26 6l11 20H27l-2-5-3 5z"/></svg>Pistenblick</strong>
+<button id="reload" aria-label="Aktualisieren"><span aria-hidden="true">↻</span> Aktualisieren</button>
+</div></header>
+<main class="wrap">
+<div class="bar intro"><div><small>Vorarlberg</small><h1>Bergwetter & Webcams</h1></div>
+<div role="group" aria-label="Zeitraum" id="days"><button aria-pressed="true">Jetzt</button><button aria-pressed="false">Morgen</button><button aria-pressed="false">Übermorgen</button></div></div>
+<p role="status"></p>
+<section aria-label="Skigebiete"></section>
+<footer>Wettermodelle für ausgewählte Höhenlagen von <a href="https://open-meteo.com/">Open-Meteo</a> · Neuschnee je Kalendertag (Prognose) · Webcam-Bilder via <a href="https://www.bergfex.at/">bergfex</a> sind unabhängig vom gewählten Tag. Aufnahmezeit beim Anbieter prüfen.</footer>
+</main>
+<script src="app.js"></script>
+</html>
